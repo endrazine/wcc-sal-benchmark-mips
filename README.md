@@ -1,5 +1,7 @@
 # WCC Native SAL Benchmark — MIPS32 (mipsel)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24997270.svg)](https://doi.org/10.5281/zenodo.24997270)
+
 Results of running the [Witchcraft Compiler Collection](https://github.com/endrazine/wcc)
 `wsh testfunc()` SAL (Source Annotation Language) benchmark on a
 **GL.iNet GL-MT300N-V2** MIPS router, validating that the fault-injection
@@ -186,8 +188,9 @@ SEED=1234 TOTAL_HOURS=24 ./mk_sal_bench_mips.sh 2>&1 | tee /root/sal-mipsel-full
   author    = {Brossard, Jonathan},
   title     = {{WCC Native SAL Benchmark} — {MIPS32} (mipsel)},
   year      = {2026},
-  publisher = {GitHub / Zenodo},
-  url       = {https://github.com/endrazine/wcc-sal-benchmark-mips},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24997270},
+  url       = {https://zenodo.org/records/24997270},
 }
 ```
 
