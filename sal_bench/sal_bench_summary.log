@@ -1,0 +1,141 @@
+=== wsh SAL annotation benchmark (MIPS) ===
+Date: Mon Dec  7 17:50:35 UTC 2026
+Architecture: mips
+Board: GL-MT300N-V2
+Kernel: 6.12.112
+CPU: MIPS 24KEc V5.5 (isa: mips1 mips2 mips32r1 mips32r2)
+libc: -rwxr-xr-x 1 root root 2032792 Apr 27  2026 /lib/mipsel-linux-gnu/libc.so.6
+Budget: 24h total, 2979s per function (hard cap)
+Trials per function: 5 deterministic + 142 random (1 run, ~18s/trial)
+Seed: 1234
+wsh start-up: 27s
+Per-call timeout (WSH_TIMEOUT): 10s
+
+
+=== Results ===
+Total benchmark time: 62008s (1033m 28s)
+Total TAG entries:    816
+Total SIG records:    2380
+Unique functions:     27
+_input_ptr (read):    568
+_output_ptr (write):  248
+_exec_ptr (exec):     0
+
+Per-function breakdown:
+---
+  __strdup  argument1  _input_ptr
+  atof  argument1  _input_ptr
+  atoi  argument1  _input_ptr
+  atol  argument1  _input_ptr
+  memchr  argument1  _input_ptr
+  memcmp  argument1  _input_ptr
+  memcmp  argument2  _input_ptr
+  memcpy  argument1  _output_ptr
+  memcpy  argument2  _input_ptr
+  memmove  argument1  _output_ptr
+  memmove  argument2  _input_ptr
+  memmove  argument3  _input_ptr
+  memset  argument1  _output_ptr
+  strcat  argument1  _input_ptr
+  strcat  argument1  _output_ptr
+  strcat  argument2  _input_ptr
+  strchr  argument1  _input_ptr
+  strcmp  argument1  _input_ptr
+  strcmp  argument2  _input_ptr
+  strcoll  argument1  _input_ptr
+  strcoll  argument2  _input_ptr
+  strcpy  argument1  _output_ptr
+  strcpy  argument2  _input_ptr
+  strcspn  argument1  _input_ptr
+  strcspn  argument2  _input_ptr
+  strlen  argument1  _input_ptr
+  strncat  argument1  _input_ptr
+  strncat  argument1  _output_ptr
+  strncat  argument2  _input_ptr
+  strncmp  argument1  _input_ptr
+  strncmp  argument2  _input_ptr
+  strncpy  argument1  _output_ptr
+  strncpy  argument2  _input_ptr
+  strnlen  argument1  _input_ptr
+  strpbrk  argument1  _input_ptr
+  strpbrk  argument2  _input_ptr
+  strrchr  argument1  _input_ptr
+  strspn  argument1  _input_ptr
+  strspn  argument2  _input_ptr
+  strstr  argument1  _input_ptr
+  strstr  argument2  _input_ptr
+  strtod  argument1  _input_ptr
+  strtod  argument2  _output_ptr
+  strtok  argument1  _input_ptr
+  strtok  argument2  _input_ptr
+  strxfrm  argument1  _output_ptr
+  strxfrm  argument2  _input_ptr
+
+PASS: Both read and write faults detected — signal handler is working!
+NOTE: wsh internal faults occurred; see stderr_*.log
+
+Output files:
+-rw-r--r-- 1 root root     603 Dec  7 17:50 /tmp/sal_bench/arch_metadata.json
+-rw-r--r-- 1 root root  151901 Dec  8 11:03 /tmp/sal_bench/learnwitch.log
+-rw-r--r-- 1 root root 1276570 Dec  8 11:04 /tmp/sal_bench/prototypes.log
+-rw-r--r-- 1 root root    2372 Dec  8 11:04 /tmp/sal_bench/sal_bench_summary.log
+-rw-r--r-- 1 root root   12239 Dec  8 09:50 /tmp/sal_bench/stderr_atof.log
+-rw-r--r-- 1 root root   12239 Dec  8 08:55 /tmp/sal_bench/stderr_atoi.log
+-rw-r--r-- 1 root root   12239 Dec  8 09:23 /tmp/sal_bench/stderr_atol.log
+-rw-r--r-- 1 root root   21680 Dec  7 21:22 /tmp/sal_bench/stderr_memchr.log
+-rw-r--r-- 1 root root   18829 Dec  7 20:38 /tmp/sal_bench/stderr_memcmp.log
+-rw-r--r-- 1 root root   30714 Dec  7 18:35 /tmp/sal_bench/stderr_memcpy.log
+-rw-r--r-- 1 root root   31756 Dec  7 19:21 /tmp/sal_bench/stderr_memmove.log
+-rw-r--r-- 1 root root   34969 Dec  7 20:06 /tmp/sal_bench/stderr_memset.log
+-rw-r--r-- 1 root root   27774 Dec  7 23:26 /tmp/sal_bench/stderr_strcat.log
+-rw-r--r-- 1 root root   18884 Dec  8 03:29 /tmp/sal_bench/stderr_strchr.log
+-rw-r--r-- 1 root root   18556 Dec  8 00:41 /tmp/sal_bench/stderr_strcmp.log
+-rw-r--r-- 1 root root   18556 Dec  8 01:47 /tmp/sal_bench/stderr_strcoll.log
+-rw-r--r-- 1 root root   27292 Dec  7 22:03 /tmp/sal_bench/stderr_strcpy.log
+-rw-r--r-- 1 root root   26098 Dec  8 06:36 /tmp/sal_bench/stderr_strcspn.log
+-rw-r--r-- 1 root root   18884 Dec  8 07:47 /tmp/sal_bench/stderr_strdup.log
+-rw-r--r-- 1 root root   18884 Dec  8 02:21 /tmp/sal_bench/stderr_strlen.log
+-rw-r--r-- 1 root root   26844 Dec  8 00:08 /tmp/sal_bench/stderr_strncat.log
+-rw-r--r-- 1 root root   18492 Dec  8 01:14 /tmp/sal_bench/stderr_strncmp.log
+-rw-r--r-- 1 root root   34255 Dec  7 22:43 /tmp/sal_bench/stderr_strncpy.log
+-rw-r--r-- 1 root root   18022 Dec  8 02:55 /tmp/sal_bench/stderr_strnlen.log
+-rw-r--r-- 1 root root   26098 Dec  8 05:19 /tmp/sal_bench/stderr_strpbrk.log
+-rw-r--r-- 1 root root   18884 Dec  8 04:03 /tmp/sal_bench/stderr_strrchr.log
+-rw-r--r-- 1 root root   21116 Dec  8 05:55 /tmp/sal_bench/stderr_strspn.log
+-rw-r--r-- 1 root root   21730 Dec  8 04:39 /tmp/sal_bench/stderr_strstr.log
+-rw-r--r-- 1 root root   22466 Dec  8 11:03 /tmp/sal_bench/stderr_strtod.log
+-rw-r--r-- 1 root root   23064 Dec  8 07:14 /tmp/sal_bench/stderr_strtok.log
+-rw-r--r-- 1 root root    4889 Dec  8 10:08 /tmp/sal_bench/stderr_strtol.log
+-rw-r--r-- 1 root root    4889 Dec  8 10:25 /tmp/sal_bench/stderr_strtoul.log
+-rw-r--r-- 1 root root   27292 Dec  8 08:28 /tmp/sal_bench/stderr_strxfrm.log
+-rw-r--r-- 1 root root    1862 Dec  8 09:50 /tmp/sal_bench/stdout_atof.log
+-rw-r--r-- 1 root root    1862 Dec  8 08:56 /tmp/sal_bench/stdout_atoi.log
+-rw-r--r-- 1 root root    1862 Dec  8 09:23 /tmp/sal_bench/stdout_atol.log
+-rw-r--r-- 1 root root    4052 Dec  7 21:22 /tmp/sal_bench/stdout_memchr.log
+-rw-r--r-- 1 root root    2462 Dec  7 20:38 /tmp/sal_bench/stdout_memcmp.log
+-rw-r--r-- 1 root root    4082 Dec  7 18:35 /tmp/sal_bench/stdout_memcpy.log
+-rw-r--r-- 1 root root    4502 Dec  7 19:21 /tmp/sal_bench/stdout_memmove.log
+-rw-r--r-- 1 root root    4262 Dec  7 20:06 /tmp/sal_bench/stdout_memset.log
+-rw-r--r-- 1 root root    4052 Dec  7 23:27 /tmp/sal_bench/stdout_strcat.log
+-rw-r--r-- 1 root root    2762 Dec  8 03:29 /tmp/sal_bench/stdout_strchr.log
+-rw-r--r-- 1 root root    2762 Dec  8 00:41 /tmp/sal_bench/stdout_strcmp.log
+-rw-r--r-- 1 root root    2762 Dec  8 01:47 /tmp/sal_bench/stdout_strcoll.log
+-rw-r--r-- 1 root root    3602 Dec  7 22:03 /tmp/sal_bench/stdout_strcpy.log
+-rw-r--r-- 1 root root    3512 Dec  8 06:36 /tmp/sal_bench/stdout_strcspn.log
+-rw-r--r-- 1 root root    2762 Dec  8 07:47 /tmp/sal_bench/stdout_strdup.log
+-rw-r--r-- 1 root root    2762 Dec  8 02:22 /tmp/sal_bench/stdout_strlen.log
+-rw-r--r-- 1 root root    3782 Dec  8 00:08 /tmp/sal_bench/stdout_strncat.log
+-rw-r--r-- 1 root root    2702 Dec  8 01:14 /tmp/sal_bench/stdout_strncmp.log
+-rw-r--r-- 1 root root    3452 Dec  7 22:43 /tmp/sal_bench/stdout_strncpy.log
+-rw-r--r-- 1 root root    2612 Dec  8 02:55 /tmp/sal_bench/stdout_strnlen.log
+-rw-r--r-- 1 root root    3512 Dec  8 05:19 /tmp/sal_bench/stdout_strpbrk.log
+-rw-r--r-- 1 root root    2762 Dec  8 04:03 /tmp/sal_bench/stdout_strrchr.log
+-rw-r--r-- 1 root root    2852 Dec  8 05:55 /tmp/sal_bench/stdout_strspn.log
+-rw-r--r-- 1 root root    2942 Dec  8 04:39 /tmp/sal_bench/stdout_strstr.log
+-rw-r--r-- 1 root root    3542 Dec  8 11:03 /tmp/sal_bench/stdout_strtod.log
+-rw-r--r-- 1 root root    3452 Dec  8 07:14 /tmp/sal_bench/stdout_strtok.log
+-rw-r--r-- 1 root root     152 Dec  8 10:08 /tmp/sal_bench/stdout_strtol.log
+-rw-r--r-- 1 root root     152 Dec  8 10:25 /tmp/sal_bench/stdout_strtoul.log
+-rw-r--r-- 1 root root    3602 Dec  8 08:28 /tmp/sal_bench/stdout_strxfrm.log
+
+=== benchmark complete ===

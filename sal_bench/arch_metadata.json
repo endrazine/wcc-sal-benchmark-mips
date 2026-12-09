@@ -1,0 +1,18 @@
+{
+  "architecture": "mips",
+  "board": "GL-MT300N-V2",
+  "kernel": "6.12.112",
+  "cpu_model": "MIPS 24KEc V5.5",
+  "cpu_isa": "mips1 mips2 mips32r1 mips32r2",
+  "libc_path": "/lib/mipsel-linux-gnu/libc.so.6",
+  "libc_version": "GNU C Library (Debian GLIBC 2.36-9+deb12u14) stable release version 2.36.",
+  "method": "fixed trial count, 1 run per function, Lua GC stopped",
+  "deterministic_trials": 5,
+  "random_trials": 142,
+  "seconds_per_function_cap": 2979,
+  "total_hours_budget": 24,
+  "seed": "1234",
+  "wsh_startup_seconds": 27,
+  "wsh_call_timeout": 10,
+  "timestamp": "2026-12-07T17:50:35Z"
+}

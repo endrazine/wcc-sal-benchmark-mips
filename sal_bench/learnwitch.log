@@ -1,0 +1,3196 @@
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1000
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x64
+SIG memcpy SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV WRITE 0x7f
+SIG memcpy SIGSEGV WRITE 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x6d01000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x100
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0x6201000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV READ 0x6201000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x100
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0xff
+SIG memcpy SIGSEGV READ 0x6201000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x1 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV READ 0x1
+SIG memcpy SIGSEGV READ 0x7f CONTROLLED
+SIG memcpy SIGSEGV READ 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x0
+SIG memcpy SIGSEGV WRITE 0x64
+SIG memcpy SIGSEGV READ 0x64 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV READ 0x7f CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x1000
+SIG memcpy SIGSEGV READ 0x6201000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memcpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument2 _input_ptr 0
+SIG memcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x80
+SIG memcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG memcpy SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG memcpy SIGSEGV READ 0xff CONTROLLED
+SIG memcpy SIGSEGV WRITE 0xffff CONTROLLED
+SIG memcpy SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memcpy SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memcpy SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6e00f9c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcpy argument1 _output_ptr 0
+SIG memcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1
+SIG memmove SIGSEGV READ 0x4241c240 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x5d0b6f8c
+SIG memmove SIGSEGV WRITE 0x100 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1000
+SIG memmove SIGSEGV READ 0x10000 CONTROLLED
+SIG memmove SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV WRITE 0xfe
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV READ 0xd0ffffc
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV WRITE 0x7f
+SIG memmove SIGSEGV WRITE 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -129
+SIG memmove SIGSEGV READ 0x424241c1 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV READ 0x7fff7ffd CONTROLLED
+SIG memmove SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+SIG memmove SIGSEGV READ 0x5d0ec89c
+SIG memmove SIGSEGV READ 0x7ffffffc CONTROLLED
+SIG memmove SIGSEGV READ 0x6d01000 CONTROLLED
+SIG memmove SIGSEGV READ 0x100
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x6201000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x5caed49c
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0xff
+SIG memmove SIGSEGV READ 0x5caed49c
+SIG memmove SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG memmove SIGSEGV READ 0x7ffc CONTROLLED
+SIG memmove SIGSEGV READ 0x56d10ae0
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+SIG memmove SIGSEGV READ 0x1 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV READ 0x7ffffffc CONTROLLED
+SIG memmove SIGSEGV READ 0x5caef187
+SIG memmove SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument3 _input_ptr 125
+SIG memmove SIGSEGV READ 0x434343c0 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x5cfec89c
+SIG memmove SIGSEGV READ 0x0
+SIG memmove SIGSEGV READ 0x5d0ec89f
+SIG memmove SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument3 _input_ptr -3
+SIG memmove SIGSEGV READ 0x43434340
+SIG memmove SIGSEGV WRITE 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV READ 0x64 CONTROLLED
+SIG memmove SIGSEGV READ 0x4a2352dc
+SIG memmove SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV READ 0x1000
+SIG memmove SIGSEGV READ 0x6201000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x6308bfc CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memmove SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV READ 0x400
+SIG memmove SIGSEGV READ 0x49634f40
+SIG memmove SIGSEGV READ 0x68fff7c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x5c9ed49c
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr 0
+SIG memmove SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr -5
+SIG memmove SIGSEGV WRITE 0x4141413c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV READ 0x80
+SIG memmove SIGSEGV READ 0x7ffffffc CONTROLLED
+SIG memmove SIGSEGV READ 0x4343c341 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument2 _input_ptr -2
+SIG memmove SIGSEGV READ 0x42424240 CONTROLLED
+SIG memmove SIGSEGV READ 0x49434247
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV READ 0x424240 CONTROLLED
+SIG memmove SIGSEGV READ 0xfc CONTROLLED
+SIG memmove SIGSEGV WRITE 0xffff CONTROLLED
+SIG memmove SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV READ 0x40 CONTROLLED
+SIG memmove SIGSEGV READ 0x508325d8
+SIG memmove SIGSEGV READ 0x5caed49c
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memmove SIGSEGV WRITE 0x66f7ffe CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memmove SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6e00f9c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memmove argument1 _output_ptr 0
+SIG memmove SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memmove SIGSEGV READ 0x49c34340
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100 CONTROLLED
+SIG memset SIGSEGV WRITE 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7f
+SIG memset SIGSEGV WRITE 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0xff
+SIG memset SIGSEGV WRITE 0x1
+SIG memset SIGSEGV WRITE 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x64
+SIG memset SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG memset SIGSEGV WRITE 0x8000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff CONTROLLED
+SIG memset SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG memset SIGSEGV WRITE 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6e00f9c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memset argument1 _output_ptr 0
+SIG memset SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x7c
+SIG memcmp SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0xff
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+SIG memcmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0xfc
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffffffc CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG memcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffc CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG memcmp SIGSEGV READ 0x3e8
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7ffc CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+SIG memcmp SIGSEGV READ 0x0
+SIG memcmp SIGSEGV READ 0x64
+SIG memcmp SIGSEGV READ 0x400 CONTROLLED
+SIG memcmp SIGSEGV READ 0x64 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x7f CONTROLLED
+SIG memcmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x1000
+SIG memcmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200 CONTROLLED
+SIG memcmp SIGSEGV READ 0x200 CONTROLLED
+SIG memcmp SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG memcmp SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x80
+SIG memcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument2 _input_ptr 0
+SIG memcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG memcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG memcmp SIGSEGV READ 0x10
+SIG memcmp SIGSEGV READ 0xff CONTROLLED
+SIG memcmp SIGSEGV READ 0xfffc CONTROLLED
+SIG memcmp SIGSEGV READ 0x424240 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+SIG memcmp SIGSEGV READ 0xfffc CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memcmp argument1 _input_ptr -1
+SIG memcmp SIGSEGV READ 0x41414140 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x100 CONTROLLED
+SIG memchr SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7f
+SIG memchr SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0xff
+SIG memchr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x10
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0xff
+SIG memchr SIGSEGV READ 0x1
+SIG memchr SIGSEGV READ 0x64
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x7fff CONTROLLED
+SIG memchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x64
+SIG memchr SIGSEGV READ 0x400 CONTROLLED
+SIG memchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x0
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x8000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x10
+SIG memchr SIGSEGV READ 0x6101000 CONTROLLED
+SIG memchr SIGSEGV READ 0xffff CONTROLLED
+SIG memchr SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG memchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG memchr SIGSEGV READ 0xffff CONTROLLED
+SIG memchr SIGSEGV READ 0x6e01000 CONTROLLED
+SIG memchr SIGSEGV READ 0x6d01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 memchr argument1 _input_ptr 0
+SIG memchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64
+SIG strcpy SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x7f
+SIG strcpy SIGSEGV WRITE 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x100
+SIG strcpy SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x100
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strcpy SIGSEGV READ 0x1 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1
+SIG strcpy SIGSEGV READ 0x7f CONTROLLED
+SIG strcpy SIGSEGV READ 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10
+SIG strcpy SIGSEGV READ 0x0
+SIG strcpy SIGSEGV WRITE 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x64 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x7f CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x1000
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x80
+SIG strcpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcpy SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument2 _input_ptr 0
+SIG strcpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strcpy SIGSEGV READ 0xff CONTROLLED
+SIG strcpy SIGSEGV WRITE 0xffff CONTROLLED
+SIG strcpy SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strcpy SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6e00f9c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcpy argument1 _output_ptr 0
+SIG strcpy SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6100c21 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x22
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6100c21 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x41414162 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x105 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 5
+SIG strncpy SIGSEGV WRITE 0x41414146 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64
+SIG strncpy SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6700021 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x95
+SIG strncpy SIGSEGV WRITE 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x670000b CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x670000b CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x87
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x100
+SIG strncpy SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 5
+SIG strncpy SIGSEGV WRITE 0x41414146 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6700021 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x121
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x22
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fff CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x8020 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1
+SIG strncpy SIGSEGV READ 0x7f CONTROLLED
+SIG strncpy SIGSEGV READ 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x6100c0b CONTROLLED
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x800a CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 20
+SIG strncpy SIGSEGV WRITE 0x6d00c14 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10
+SIG strncpy SIGSEGV READ 0x0
+SIG strncpy SIGSEGV WRITE 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x64 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x7f CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x21
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x1000
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x221
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6100c21 CONTROLLED
+SIG strncpy SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 11
+SIG strncpy SIGSEGV WRITE 0x670000b CONTROLLED
+SIG strncpy SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x10000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x20
+SIG strncpy SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 16
+SIG strncpy SIGSEGV WRITE 0x6700010 CONTROLLED
+SIG strncpy SIGSEGV READ 0x80
+SIG strncpy SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncpy SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument2 _input_ptr 0
+SIG strncpy SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 7
+SIG strncpy SIGSEGV WRITE 0x6700007 CONTROLLED
+SIG strncpy SIGSEGV READ 0x424242 CONTROLLED
+SIG strncpy SIGSEGV READ 0xff CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x1000f CONTROLLED
+SIG strncpy SIGSEGV WRITE 0x424263 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x41414162 CONTROLLED
+SIG strncpy SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6700021 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x41414162 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 0
+SIG strncpy SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6700021 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 33
+SIG strncpy SIGSEGV WRITE 0x6e00fbd CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncpy argument1 _output_ptr 7
+SIG strncpy SIGSEGV WRITE 0x6d00c07 CONTROLLED
+SIG strncpy SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x100 CONTROLLED
+SIG strcat SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7f
+SIG strcat SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0xff
+SIG strcat SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0xff
+SIG strcat SIGSEGV READ 0x1
+SIG strcat SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x64
+SIG strcat SIGSEGV READ 0x400 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x7f CONTROLLED
+SIG strcat SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x10000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument2 _input_ptr 0
+SIG strcat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x10
+SIG strcat SIGSEGV READ 0xff CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x40 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcat SIGSEGV READ 0xffff CONTROLLED
+SIG strcat SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _output_ptr 0
+SIG strcat SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcat argument1 _input_ptr 0
+SIG strcat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x6100c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x6100c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x100 CONTROLLED
+SIG strncat SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 0
+SIG strncat SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7f
+SIG strncat SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0xff
+SIG strncat SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0xff
+SIG strncat SIGSEGV READ 0x1
+SIG strncat SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 11
+SIG strncat SIGSEGV WRITE 0x6100c0b CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 20
+SIG strncat SIGSEGV WRITE 0x6d00c14 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x64
+SIG strncat SIGSEGV READ 0x400 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x7f CONTROLLED
+SIG strncat SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 33
+SIG strncat SIGSEGV WRITE 0x6100c21 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x10000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6801000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncat SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument2 _input_ptr 0
+SIG strncat SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x10
+SIG strncat SIGSEGV READ 0xff CONTROLLED
+SIG strncat SIGSEGV READ 0xffff CONTROLLED
+SIG strncat SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x40 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0x6701000 CONTROLLED
+SIG strncat SIGSEGV READ 0xffff CONTROLLED
+SIG strncat SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _output_ptr 7
+SIG strncat SIGSEGV WRITE 0x6d00c07 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncat argument1 _input_ptr 0
+SIG strncat SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100 CONTROLLED
+SIG strcmp SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x7f
+SIG strcmp SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+SIG strcmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0xff
+SIG strcmp SIGSEGV READ 0x1
+SIG strcmp SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x3e8
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x64
+SIG strcmp SIGSEGV READ 0x400 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7f CONTROLLED
+SIG strcmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strcmp SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument2 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcmp SIGSEGV READ 0x10
+SIG strcmp SIGSEGV READ 0xff CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+SIG strcmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcmp SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcmp argument1 _input_ptr 0
+SIG strcmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100 CONTROLLED
+SIG strncmp SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x7f
+SIG strncmp SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+SIG strncmp SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0xff
+SIG strncmp SIGSEGV READ 0x1
+SIG strncmp SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x3e8
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x64
+SIG strncmp SIGSEGV READ 0x400 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7f CONTROLLED
+SIG strncmp SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x8000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10000 CONTROLLED
+SIG strncmp SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument2 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x42424242 CONTROLLED
+SIG strncmp SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strncmp SIGSEGV READ 0x10
+SIG strncmp SIGSEGV READ 0xff CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+SIG strncmp SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+SIG strncmp SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strncmp argument1 _input_ptr 0
+SIG strncmp SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100 CONTROLLED
+SIG strcoll SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x7f
+SIG strcoll SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+SIG strcoll SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0xff
+SIG strcoll SIGSEGV READ 0x1
+SIG strcoll SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x3e8
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x64
+SIG strcoll SIGSEGV READ 0x400 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7f CONTROLLED
+SIG strcoll SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x8000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10000 CONTROLLED
+SIG strcoll SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument2 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcoll SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcoll SIGSEGV READ 0x10
+SIG strcoll SIGSEGV READ 0xff CONTROLLED
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+SIG strcoll SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcoll SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcoll argument1 _input_ptr 0
+SIG strcoll SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100 CONTROLLED
+SIG strlen SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7f
+SIG strlen SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0xff
+SIG strlen SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0xff
+SIG strlen SIGSEGV READ 0x1
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x7fff CONTROLLED
+SIG strlen SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x64
+SIG strlen SIGSEGV READ 0x400 CONTROLLED
+SIG strlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x0
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x10
+SIG strlen SIGSEGV READ 0xffff CONTROLLED
+SIG strlen SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strlen SIGSEGV READ 0xffff CONTROLLED
+SIG strlen SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strlen argument1 _input_ptr 0
+SIG strlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100 CONTROLLED
+SIG strnlen SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7f
+SIG strnlen SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xff
+SIG strnlen SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0xff
+SIG strnlen SIGSEGV READ 0x1
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fff CONTROLLED
+SIG strnlen SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x64
+SIG strnlen SIGSEGV READ 0x400 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x0
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x8000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x10
+SIG strnlen SIGSEGV READ 0xffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0x6701000 CONTROLLED
+SIG strnlen SIGSEGV READ 0xffff CONTROLLED
+SIG strnlen SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strnlen argument1 _input_ptr 0
+SIG strnlen SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100 CONTROLLED
+SIG strchr SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7f
+SIG strchr SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0xff
+SIG strchr SIGSEGV READ 0x1
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x64
+SIG strchr SIGSEGV READ 0x400 CONTROLLED
+SIG strchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x0
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x10
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strchr SIGSEGV READ 0xffff CONTROLLED
+SIG strchr SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strchr argument1 _input_ptr 0
+SIG strchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100 CONTROLLED
+SIG strrchr SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7f
+SIG strrchr SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff
+SIG strrchr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0xff
+SIG strrchr SIGSEGV READ 0x1
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fff CONTROLLED
+SIG strrchr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x64
+SIG strrchr SIGSEGV READ 0x400 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x0
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x8000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x10
+SIG strrchr SIGSEGV READ 0xffff CONTROLLED
+SIG strrchr SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strrchr SIGSEGV READ 0xffff CONTROLLED
+SIG strrchr SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strrchr argument1 _input_ptr 0
+SIG strrchr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x100 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+SIG strstr SIGSEGV READ 0x7f
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x100
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xff
+SIG strstr SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x1 CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x1
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+SIG strstr SIGSEGV READ 0x3e8
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+SIG strstr SIGSEGV READ 0x10
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x64 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x7f CONTROLLED
+SIG strstr SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x1000
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x200
+SIG strstr SIGSEGV READ 0x200 CONTROLLED
+SIG strstr SIGSEGV READ 0x200 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x10000 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x80
+SIG strstr SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strstr SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument2 _input_ptr 0
+SIG strstr SIGSEGV READ 0x42424242 CONTROLLED
+SIG strstr SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+SIG strstr SIGSEGV READ 0xff CONTROLLED
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+SIG strstr SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x40 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0x6701000 CONTROLLED
+SIG strstr SIGSEGV READ 0xffff CONTROLLED
+SIG strstr SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strstr argument1 _input_ptr 0
+SIG strstr SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x7f
+SIG strpbrk SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x100
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1
+SIG strpbrk SIGSEGV READ 0x7f CONTROLLED
+SIG strpbrk SIGSEGV READ 0x3e8
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10
+SIG strpbrk SIGSEGV READ 0x0
+SIG strpbrk SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x64 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7f CONTROLLED
+SIG strpbrk SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x1000
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x200 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x10000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x80
+SIG strpbrk SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument2 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x42424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+SIG strpbrk SIGSEGV READ 0xff CONTROLLED
+SIG strpbrk SIGSEGV READ 0xffff CONTROLLED
+SIG strpbrk SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x40 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strpbrk argument1 _input_ptr 0
+SIG strpbrk SIGSEGV READ 0x41414141 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6701000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strpbrk SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x100 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x64
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x7f
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x100
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x1 CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x1
+SIG strspn SIGSEGV READ 0x7f CONTROLLED
+SIG strspn SIGSEGV READ 0x3e8
+SIG strspn SIGSEGV READ 0x0
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strspn SIGSEGV READ 0x10
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x64 CONTROLLED
+SIG strspn SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strspn SIGSEGV READ 0x7f CONTROLLED
+SIG strspn SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x1000
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x200
+SIG strspn SIGSEGV READ 0x200 CONTROLLED
+SIG strspn SIGSEGV READ 0x200 CONTROLLED
+SIG strspn SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x80
+SIG strspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strspn SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument2 _input_ptr 0
+SIG strspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strspn SIGSEGV READ 0xff CONTROLLED
+SIG strspn SIGSEGV READ 0xffff CONTROLLED
+SIG strspn SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strspn argument1 _input_ptr 0
+SIG strspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x7f
+SIG strcspn SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x100
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x1 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x3e8
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+SIG strcspn SIGSEGV READ 0x10
+SIG strcspn SIGSEGV READ 0x0
+SIG strcspn SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x64 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x7f CONTROLLED
+SIG strcspn SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x1000
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200 CONTROLLED
+SIG strcspn SIGSEGV READ 0x200 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x10000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x80
+SIG strcspn SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument2 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x42424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+SIG strcspn SIGSEGV READ 0xff CONTROLLED
+SIG strcspn SIGSEGV READ 0xffff CONTROLLED
+SIG strcspn SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x40 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strcspn argument1 _input_ptr 0
+SIG strcspn SIGSEGV READ 0x41414141 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6701000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strcspn SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100 CONTROLLED
+SIG strtok SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f
+SIG strtok SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+SIG strtok SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0xff
+SIG strtok SIGSEGV READ 0x1
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x3e8
+SIG strtok SIGSEGV READ 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fff CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x64
+SIG strtok SIGSEGV READ 0x400 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x7f CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x8000 CONTROLLED
+SIG strtok SIGSEGV READ 0x200 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x10000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6801000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument2 _input_ptr 0
+SIG strtok SIGSEGV READ 0x42424242 CONTROLLED
+SIG strtok SIGSEGV READ 0x5ffff05 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x10
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x40 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0x6701000 CONTROLLED
+SIG strtok SIGSEGV READ 0xffff CONTROLLED
+SIG strtok SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtok argument1 _input_ptr 0
+SIG strtok SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100 CONTROLLED
+SIG __strdup SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7f
+SIG __strdup SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0xff
+SIG __strdup SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0xff
+SIG __strdup SIGSEGV READ 0x1
+SIG __strdup SIGSEGV READ 0x64
+SIG __strdup SIGSEGV READ 0x7fffffff CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fff CONTROLLED
+SIG __strdup SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x64
+SIG __strdup SIGSEGV READ 0x400 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x0
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x8000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x10
+SIG __strdup SIGSEGV READ 0xffff CONTROLLED
+SIG __strdup SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0x6701000 CONTROLLED
+SIG __strdup SIGSEGV READ 0xffff CONTROLLED
+SIG __strdup SIGSEGV READ 0x6e01000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 __strdup argument1 _input_ptr 0
+SIG __strdup SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x64
+SIG strxfrm SIGSEGV WRITE 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV WRITE 0x7f
+SIG strxfrm SIGSEGV WRITE 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x100
+SIG strxfrm SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x100
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1
+SIG strxfrm SIGSEGV READ 0x7f CONTROLLED
+SIG strxfrm SIGSEGV READ 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10
+SIG strxfrm SIGSEGV READ 0x0
+SIG strxfrm SIGSEGV WRITE 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x64 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6e01000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7f CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x1000
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6100c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x400
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x10000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x80
+SIG strxfrm SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strxfrm SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument2 _input_ptr 0
+SIG strxfrm SIGSEGV READ 0x42424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x5ffff05 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x424242 CONTROLLED
+SIG strxfrm SIGSEGV READ 0xff CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0xffff CONTROLLED
+SIG strxfrm SIGSEGV WRITE 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6700000 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6e00f9c CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strxfrm argument1 _output_ptr 0
+SIG strxfrm SIGSEGV WRITE 0x6d00c00 CONTROLLED
+SIG strxfrm SIGSEGV READ 0x6801000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100 CONTROLLED
+SIG atoi SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+SIG atoi SIGSEGV READ 0x7f
+SIG atoi SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xff
+SIG atoi SIGSEGV READ 0x1
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x7fff CONTROLLED
+SIG atoi SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x64
+SIG atoi SIGSEGV READ 0x400 CONTROLLED
+SIG atoi SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x0
+SIG atoi SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0x10
+SIG atoi SIGSEGV READ 0xffff CONTROLLED
+SIG atoi SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+SIG atoi SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atoi argument1 _input_ptr 0
+SIG atoi SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100 CONTROLLED
+SIG atol SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+SIG atol SIGSEGV READ 0x7f
+SIG atol SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xff
+SIG atol SIGSEGV READ 0x1
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x7fff CONTROLLED
+SIG atol SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x64
+SIG atol SIGSEGV READ 0x400 CONTROLLED
+SIG atol SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x0
+SIG atol SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0x10
+SIG atol SIGSEGV READ 0xffff CONTROLLED
+SIG atol SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+SIG atol SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atol argument1 _input_ptr 0
+SIG atol SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100 CONTROLLED
+SIG atof SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+SIG atof SIGSEGV READ 0x7f
+SIG atof SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xff
+SIG atof SIGSEGV READ 0x1
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x7fff CONTROLLED
+SIG atof SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x64
+SIG atof SIGSEGV READ 0x400 CONTROLLED
+SIG atof SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x0
+SIG atof SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x8000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0x10
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+SIG atof SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG atof SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 atof argument1 _input_ptr 0
+SIG atof SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtol SIGSEGV WRITE 0x0
+SIG strtol SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtoul SIGSEGV WRITE 0x0
+SIG strtoul SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1000
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x64
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV READ 0x7f
+SIG strtod SIGSEGV READ 0x20
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0xff
+SIG strtod SIGSEGV READ 0x1
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6d00c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x100
+SIG strtod SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV READ 0x10
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x200
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0xff
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+SIG strtod SIGSEGV READ 0x1
+SIG strtod SIGSEGV READ 0x64
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x10
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x100
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x3e8
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x7fff CONTROLLED
+SIG strtod SIGSEGV READ 0x7fffffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x64
+SIG strtod SIGSEGV READ 0x400 CONTROLLED
+SIG strtod SIGSEGV READ 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x0
+SIG strtod SIGSEGV WRITE 0x0
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV READ 0x200
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0x8000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x200 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x10000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x80
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6800000 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0x10
+SIG strtod SIGSEGV WRITE 0x0
+SIG strtod SIGSEGV READ 0xffff CONTROLLED
+SIG strtod SIGSEGV READ 0x424242 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV WRITE 0x40 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument2 _output_ptr 0
+SIG strtod SIGSEGV WRITE 0x6200c00 CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
+SIG strtod SIGSEGV READ 0xffff CONTROLLED
+TAG /lib/mipsel-linux-gnu/libc.so.6 strtod argument1 _input_ptr 0
+SIG strtod SIGSEGV READ 0x41414141 CONTROLLED
